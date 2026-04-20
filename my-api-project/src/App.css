@@ -1,0 +1,11 @@
+body{
+      margin: 0px;
+      padding: 0px;
+      font-family: 'Times New Roman', Times, serif;
+       background-image: url('./unnamed.jpg');
+     background-size: cover;
+     background-repeat: none;
+     background-position: center;
+     min-height: 200vh;
+}
+    
